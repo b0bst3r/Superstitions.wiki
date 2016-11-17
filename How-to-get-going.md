@@ -1,0 +1,10 @@
+To get started in Superstitions I suggest going with Actually Additions for power and beginner ore processing.
+
+For storage you have so many options, soooo many, suggest Actually Additions crates instead of chests and then when you unlocked EnderIO have a look at Ender Utilities Handy chests.
+
+Once you get established there's Refined Storage (AE1 clone) or Applied Energistics 2 whichever takes your fancy (AE2 will need to be unlocked though).
+
+For tools you have an array of Silents Gems tools which have a special ability once empowered.  Then old favorites such as the Mekanism Disassembler.
+
+For flight you have so many options, I suggest Extra Utils 2 and/or Bauble Stuff to start with then Draconic Evolution for the latter stages.
+
