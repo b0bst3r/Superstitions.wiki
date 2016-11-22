@@ -1,4 +1,6 @@
-To get started in Superstitions I suggest going with Actually Additions for power and beginner ore processing.
+To get started in Superstitions I suggest going with either Extra Utils 2 (generator/furnace/crusher) or Actually Additions for power and beginner ore processing.
+
+Actually Additions way requires you to make an Atomic Reconstructor, place down a redstone block in front of it to turn it into Restonia Crystal.
 
 For storage you have so many options, soooo many, suggest Actually Additions crates instead of chests and then when you unlocked EnderIO have a look at Ender Utilities Handy chests.
 
